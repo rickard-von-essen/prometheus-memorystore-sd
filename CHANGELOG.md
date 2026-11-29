@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.127](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.126...v1.2.127) (2026-11-29)
+
+### Build System
+
+* **deps:** update module github.com/prometheus/exporter-toolkit to v0.21.0 ([#342](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/342)) ([a394ee9](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/a394ee918f586048647f161bec9f89cdf11ca46f))
+
 ## [1.2.126](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.125...v1.2.126) (2026-11-25)
 
 ### Miscellaneous Chores
