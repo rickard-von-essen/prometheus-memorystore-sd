@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.129](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.128...v1.2.129) (2026-12-08)
+
+### Miscellaneous Chores
+
+* **deps:** update dependency goreleaser/goreleaser to v2.20.4 ([#344](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/344)) ([481e935](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/481e935e21972338924c80f604bf4134b02a32b6))
+* **deps:** update dependency goreleaser/goreleaser to v2.20.5 ([#345](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/345)) ([7a534c7](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/7a534c77848c8d0e52398dd2a7724e42bb2a5318))
+
+### Build System
+
+* **deps:** update quay.io/prometheus/busybox docker digest to 77cb5ce ([#346](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/346)) ([073bfad](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/073bfad746d01168bbbe7d5be126276d5459e641))
+
 ## [1.2.128](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.127...v1.2.128) (2026-12-02)
 
 ### Build System
