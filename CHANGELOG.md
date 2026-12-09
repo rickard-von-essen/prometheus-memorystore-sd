@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.130](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.129...v1.2.130) (2026-12-09)
+
+### Build System
+
+* **deps:** update go toolchain directive to v1.27.5 ([#347](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/347)) ([8f34912](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/8f349124e71080d873c2eaf0a90a0e9c23a232a2))
+
 ## [1.2.129](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.128...v1.2.129) (2026-12-08)
 
 ### Miscellaneous Chores
