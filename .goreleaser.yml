@@ -95,7 +95,7 @@ kos:
     tags:
       - '{{ .Tag }}'
       - latest
-    base_image: quay.io/prometheus/busybox@sha256:0925585e262ddf091472e8c6b16463d9e551e8b6419a7e233328ebeecd235430
+    base_image: quay.io/prometheus/busybox@sha256:5e2cf4fc4810c0a46d59bffb6daa8516d25aa5cea677103d0ad52bd81cb8651a
     creation_time: '{{ .CommitTimestamp }}'
     ko_data_creation_time: '{{ .CommitTimestamp }}'
     labels:
