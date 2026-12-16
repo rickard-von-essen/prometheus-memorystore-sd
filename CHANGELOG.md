@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.132](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.131...v1.2.132) (2026-12-16)
+
+### Miscellaneous Chores
+
+* **deps:** update dependency golangci/golangci-lint to v2.16.0 ([#350](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/350)) ([c86ce78](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/c86ce78a0d3ba21b4ee1448be3412612866ce156))
+* **deps:** update dependency goreleaser/goreleaser to v2.20.6 ([#351](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/351)) ([07c2b7c](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/07c2b7cb0a64bc82c292b19c259e9e41dc1109b7))
+* **deps:** update dependency semantic-release to v26.0.2 ([#352](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/352)) ([9262200](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/92622007154d71ef21c39d57387e686d1f97743c))
+* **deps:** update github/codeql-action action to v4.39.6 ([#349](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/349)) ([af749cd](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/af749cda563fcf26816be18b5f08de4bd4c2d66d))
+* **deps:** update github/codeql-action action to v4.39.7 ([#353](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/353)) ([1d6362f](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/1d6362f623a86671ef46be984e18d0b29325ced0))
+
+### Build System
+
+* **deps:** update quay.io/prometheus/busybox docker digest to 5e2cf4f ([#354](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/354)) ([73b07b2](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/73b07b2d81556b218818aa8e4d6529f6955d51da))
+
 ## [1.2.131](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.130...v1.2.131) (2026-12-10)
 
 ### Build System
