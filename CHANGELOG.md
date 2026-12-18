@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.134](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.133...v1.2.134) (2026-12-18)
+
+### Build System
+
+* **deps:** update quay.io/prometheus/busybox docker digest to a3618cb ([#357](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/357)) ([e8049a4](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/e8049a46d0e394bc05ad1cadd88e308220fcb642))
+
 ## [1.2.133](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.132...v1.2.133) (2026-12-17)
 
 ### Build System
