@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.135](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.134...v1.2.135) (2026-12-19)
+
+### Build System
+
+* **deps:** update module github.com/prometheus/prometheus to v0.317.0 ([#359](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/359)) ([7d06ecc](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/7d06ecc9dd3d7235704fc3be22280203877eee6f))
+
 ## [1.2.134](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.133...v1.2.134) (2026-12-18)
 
 ### Build System
