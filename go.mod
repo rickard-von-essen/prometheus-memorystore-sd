@@ -13,7 +13,7 @@ require (
 	github.com/prometheus/prometheus v0.317.0
 	github.com/stretchr/testify v1.12.1
 	google.golang.org/api v0.318.0
-	google.golang.org/grpc v1.85.1
+	google.golang.org/grpc v1.86.0
 )
 
 require (
