@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.136](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.135...v1.2.136) (2026-12-19)
+
+### Build System
+
+* **deps:** update module google.golang.org/api to v0.318.0 ([#358](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/358)) ([1f419d1](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/1f419d15736297109175379d87ed69a829215579))
+
 ## [1.2.135](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.134...v1.2.135) (2026-12-19)
 
 ### Build System
