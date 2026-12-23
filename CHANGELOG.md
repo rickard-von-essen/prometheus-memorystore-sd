@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.138](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.137...v1.2.138) (2026-12-23)
+
+### Miscellaneous Chores
+
+* **deps:** update dependency goreleaser/goreleaser to v2.20.7 ([#364](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/364)) ([a5cb26e](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/a5cb26e8527a480d757f8c6b1e3eeee211e15ee9))
+* **deps:** update golangci/golangci-lint-action action to v10 ([3422361](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/3422361b58aa21d5483476d5ce9119810cc39af0))
+* **deps:** update semantic-release monorepo ([1e31de4](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/1e31de4551f19fd4613f2b9312beec2c9f821012))
+* **deps:** update semantic-release monorepo ([#362](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/362)) ([6fb06ff](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/6fb06ff589ac9cd721688ee48b47d470d4d27644))
+
+### Build System
+
+* **deps:** update module cloud.google.com/go/memcache to v1.20.0 ([#365](https://github.com/rickard-von-essen/prometheus-memorystore-sd/issues/365)) ([0a06fb1](https://github.com/rickard-von-essen/prometheus-memorystore-sd/commit/0a06fb1a61ba8349d070201ae2041541eb5e475c))
+
 ## [1.2.137](https://github.com/rickard-von-essen/prometheus-memorystore-sd/compare/v1.2.136...v1.2.137) (2026-12-19)
 
 ### Build System
